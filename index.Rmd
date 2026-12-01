@@ -1,0 +1,19 @@
+---
+title: "index"
+author: "Amber Murphy"
+date: "2026-12-01"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Amber Murphy Website
+
+Welcome to my website.
+I am a biotechnologist, currently in undergraduate schooling, but I soon hope to be involved in the field of medical research.
+
+##Projects
+
+[Flu season Statistical analysis for the years 2018-2020](Flu-season-statistical-discrepancy-in-2020.html)

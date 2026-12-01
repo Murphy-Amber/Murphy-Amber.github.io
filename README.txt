@@ -1,0 +1,1 @@
+This project is on flu statistical information collected by the CDC from both public health and clinical laboratories across the united states. This analysis follows the years 2018 through October of 2026. The project's purpose is to look for flu data anomalies around the covid lockdown years, roughly 2020 through 2022. 
